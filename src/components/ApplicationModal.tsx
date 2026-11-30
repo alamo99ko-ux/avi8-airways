@@ -11,7 +11,8 @@ interface ApplicationModalProps {
 export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [license, setLicense] = useState('CPL / IR / MEP');
+  const [email, setEmail] = useState('');
+  const [cplYear, setCplYear] = useState('');
   const [hours, setHours] = useState('');
   const [note, setNote] = useState('');
   const [advisorId, setAdvisorId] = useState('cindy');
@@ -24,8 +25,8 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
 
   const formattedMessage =
     lang === 'ko'
-      ? `[AVi8 Airways 부기장 상담신청]\n- 성함: ${name}\n- 연락처: ${phone}\n- 보유 면장: ${license}\n- 총 비행시간: ${hours || '미기입'}\n- 문의사항: ${note || '기종전환 및 500시간 분할납부 상담 희망'}`
-      : `[AVi8 Airways First Officer Inquiry]\n- Name: ${name}\n- Contact: ${phone}\n- License: ${license}\n- Total Flight Hours: ${hours || 'N/A'}\n- Message: ${note || 'Type Rating & 500-hr instalment consultation'}`;
+      ? `이름 : ${name}\n휴대번호: ${phone}\n이메일주소: ${email || '미기입'}\nCPL 취득년도 : ${cplYear || '미기입'}\n총비행시간 : ${hours || '미기입'}\n${note ? `문의메시지 : ${note}\n` : ''}메시지 남겨주시면 상담일자를 안내드리겠습니다.`
+      : `Name : ${name}\nMobile Number: ${phone}\nEmail Address: ${email || 'N/A'}\nCPL Issue Year : ${cplYear || 'N/A'}\nTotal Flight Hours : ${hours || 'N/A'}\n${note ? `Message : ${note}\n` : ''}Please leave a message and we will guide you on your consultation date.`;
 
   const smsHref = `sms:${selectedAdvisor.phoneRaw}?body=${encodeURIComponent(formattedMessage)}`;
 
@@ -56,7 +57,7 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
           <div>
             <h3 id="modal-apply-title" className="text-lg font-bold text-slate-900">
-              {lang === 'ko' ? '부기장 입사·훈련 상담 신청서' : 'First Officer Consultation Form'}
+              {lang === 'ko' ? '상담 신청서' : 'Consultation Application'}
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
               {lang === 'ko'
@@ -80,7 +81,7 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                    {lang === 'ko' ? '성함 *' : 'Full Name *'}
+                    {lang === 'ko' ? '이름 *' : 'Name *'}
                   </label>
                   <input
                     type="text"
@@ -93,7 +94,7 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
                 </div>
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                    {lang === 'ko' ? '연락처 *' : 'Mobile / Contact *'}
+                    {lang === 'ko' ? '휴대번호 *' : 'Mobile Number *'}
                   </label>
                   <input
                     type="tel"
@@ -106,27 +107,35 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
                 </div>
               </div>
 
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                  {lang === 'ko' ? '이메일주소' : 'Email Address'}
+                </label>
+                <input
+                  type="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="pilot@example.com"
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600"
+                />
+              </div>
+
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                    {lang === 'ko' ? '보유 면장' : 'Pilot License Held'}
+                    {lang === 'ko' ? 'CPL 취득년도' : 'CPL Issue Year'}
                   </label>
-                  <select
-                    value={license}
-                    onChange={(e) => setLicense(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sky-600"
-                  >
-                    <option value="CPL / IR / MEP">CPL / IR / MEP</option>
-                    <option value="Frozen ATPL">Frozen ATPL</option>
-                    <option value="ATPL">ATPL</option>
-                    <option value="Student / Preparing">
-                      {lang === 'ko' ? '면장 취득 예정' : 'License In Progress'}
-                    </option>
-                  </select>
+                  <input
+                    type="text"
+                    value={cplYear}
+                    onChange={(e) => setCplYear(e.target.value)}
+                    placeholder={lang === 'ko' ? '예: 2024년' : 'e.g. 2024'}
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-600"
+                  />
                 </div>
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                    {lang === 'ko' ? '총 비행시간 (Hours)' : 'Total Flight Hours'}
+                    {lang === 'ko' ? '총비행시간' : 'Total Flight Hours'}
                   </label>
                   <input
                     type="text"
@@ -167,7 +176,7 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
 
               <div>
                 <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                  {lang === 'ko' ? '추가 문의사항' : 'Additional Questions'}
+                  {lang === 'ko' ? '남기실 메시지' : 'Message'}
                 </label>
                 <textarea
                   rows={2}
@@ -175,8 +184,8 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
                   onChange={(e) => setNote(e.target.value)}
                   placeholder={
                     lang === 'ko'
-                      ? '12월 즉시 훈련시작 일정, 분할납부, 급여·처우 등 문의사항을 남겨주세요.'
-                      : 'Questions about December training start, instalment plan, etc.'
+                      ? '메시지 남겨주시면 상담일자를 안내드리겠습니다.'
+                      : 'Leave a message and we will guide you on your consultation date.'
                   }
                   className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-600"
                 />

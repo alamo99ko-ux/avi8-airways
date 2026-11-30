@@ -32,8 +32,10 @@ export const COUNSELORS: Counselor[] = [
     roleEn: 'First Officer Recruitment & Training Advisor',
     phoneDisplay: '010-2441-7870',
     phoneRaw: '01024417870',
-    smsBodyKo: '[AVi8 Airways 부기장 상담신청] 성함 / 보유면장 / 총 비행시간을 남겨주시면 확인 후 연락드리겠습니다.',
-    smsBodyEn: '[AVi8 Airways First Officer Inquiry] Name / License Held / Total Flight Hours:',
+    smsBodyKo:
+      '이름 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+    smsBodyEn:
+      'Name :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
   },
   {
     id: 'harrison',
@@ -43,8 +45,10 @@ export const COUNSELORS: Counselor[] = [
     roleEn: 'Flight Operations & Type Rating Advisor',
     phoneDisplay: '010-3962-7856',
     phoneRaw: '01039627856',
-    smsBodyKo: '[AVi8 Airways 부기장 상담신청] 성함 / 보유면장 / 총 비행시간을 남겨주시면 확인 후 연락드리겠습니다.',
-    smsBodyEn: '[AVi8 Airways First Officer Inquiry] Name / License Held / Total Flight Hours:',
+    smsBodyKo:
+      '이름 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+    smsBodyEn:
+      'Name :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
   },
 ];
 
