@@ -230,11 +230,17 @@ export default function App() {
 
                 <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
                   <a
-                    href="#apply"
+                    href={GOOGLE_FORM_URL || '#apply'}
+                    target={GOOGLE_FORM_URL ? '_blank' : undefined}
+                    rel={GOOGLE_FORM_URL ? 'noopener noreferrer' : undefined}
                     className="px-6 py-3.5 min-h-[48px] inline-flex items-center justify-center gap-2 rounded-lg bg-sky-700 hover:bg-sky-800 text-white text-base font-semibold transition-colors whitespace-nowrap shrink-0"
                   >
                     <span>{t.hero.primaryCta}</span>
-                    <ArrowRight className="w-4 h-4" />
+                    {GOOGLE_FORM_URL ? (
+                      <ExternalLink className="w-4 h-4" />
+                    ) : (
+                      <ArrowRight className="w-4 h-4" />
+                    )}
                   </a>
                   <a
                     href="#fees"

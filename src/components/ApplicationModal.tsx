@@ -25,8 +25,8 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
 
   const formattedMessage =
     lang === 'ko'
-      ? `이름 : ${name}\n휴대번호: ${phone}\n이메일주소: ${email || '미기입'}\nCPL 취득년도 : ${cplYear || '미기입'}\n총비행시간 : ${hours || '미기입'}\n${note ? `문의메시지 : ${note}\n` : ''}메시지 남겨주시면 상담일자를 안내드리겠습니다.`
-      : `Name : ${name}\nMobile Number: ${phone}\nEmail Address: ${email || 'N/A'}\nCPL Issue Year : ${cplYear || 'N/A'}\nTotal Flight Hours : ${hours || 'N/A'}\n${note ? `Message : ${note}\n` : ''}Please leave a message and we will guide you on your consultation date.`;
+      ? `익명 또는 닉네임 : ${name}\n휴대번호: ${phone}\n이메일주소: ${email || '미기입'}\nCPL 취득년도 : ${cplYear || '미기입'}\n총비행시간 : ${hours || '미기입'}\n${note ? `문의메시지 : ${note}\n` : ''}메시지 남겨주시면 상담일자를 안내드리겠습니다.`
+      : `Anonymous or Nickname : ${name}\nMobile Number: ${phone}\nEmail Address: ${email || 'N/A'}\nCPL Issue Year : ${cplYear || 'N/A'}\nTotal Flight Hours : ${hours || 'N/A'}\n${note ? `Message : ${note}\n` : ''}Please leave a message and we will guide you on your consultation date.`;
 
   const smsHref = `sms:${selectedAdvisor.phoneRaw}?body=${encodeURIComponent(formattedMessage)}`;
 
@@ -81,14 +81,14 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1.5">
-                    {lang === 'ko' ? '이름 *' : 'Name *'}
+                    {lang === 'ko' ? '익명 또는 닉네임 *' : 'Anonymous or Nickname *'}
                   </label>
                   <input
                     type="text"
                     required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    placeholder={lang === 'ko' ? '홍길동' : 'Jane Doe'}
+                    placeholder={lang === 'ko' ? '익명 / 닉네임' : 'Nickname'}
                     className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-600 focus:border-sky-600"
                   />
                 </div>

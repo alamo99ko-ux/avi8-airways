@@ -4,7 +4,7 @@ export type Language = 'ko' | 'en';
  * 상담신청링크 (구글폼 URL 연결 위치)
  * 아래 따옴표 안에 실제 구글폼 URL을 입력하시면 상담신청링크 버튼이 해당 URL로 바로 연결됩니다.
  */
-export const GOOGLE_FORM_URL = '';
+export const GOOGLE_FORM_URL = 'https://forms.gle/tPdMymNyHEJ1vbyQ6';
 
 export const HERO_IMAGE = '/src/assets/images/hero_avi8_airbus_1796021533273.jpg';
 export const A320_IMAGE = '/src/assets/images/fleet_a320_passenger_1796021533850.jpg';
@@ -33,9 +33,9 @@ export const COUNSELORS: Counselor[] = [
     phoneDisplay: '010-2441-7870',
     phoneRaw: '01024417870',
     smsBodyKo:
-      '이름 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
     smsBodyEn:
-      'Name :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
   },
   {
     id: 'harrison',
@@ -46,9 +46,9 @@ export const COUNSELORS: Counselor[] = [
     phoneDisplay: '010-3962-7856',
     phoneRaw: '01039627856',
     smsBodyKo:
-      '이름 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
     smsBodyEn:
-      'Name :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
   },
 ];
 
