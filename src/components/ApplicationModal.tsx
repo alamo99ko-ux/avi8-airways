@@ -25,8 +25,8 @@ export function ApplicationModal({ open, onClose, lang }: ApplicationModalProps)
 
   const formattedMessage =
     lang === 'ko'
-      ? `익명 또는 닉네임 : ${name}\n휴대번호: ${phone}\n이메일주소: ${email || '미기입'}\nCPL 취득년도 : ${cplYear || '미기입'}\n총비행시간 : ${hours || '미기입'}\n${note ? `문의메시지 : ${note}\n` : ''}메시지 남겨주시면 상담일자를 안내드리겠습니다.\n개인정보수집및활용에 동의합니다`
-      : `Anonymous or Nickname : ${name}\nMobile Number: ${phone}\nEmail Address: ${email || 'N/A'}\nCPL Issue Year : ${cplYear || 'N/A'}\nTotal Flight Hours : ${hours || 'N/A'}\n${note ? `Message : ${note}\n` : ''}Please leave a message and we will guide you on your consultation date.\nI consent to the collection and use of personal information.`;
+      ? `익명 또는 닉네임 : ${name}\n휴대번호: ${phone}\n이메일주소: ${email || '미기입'}\nCPL 취득년도 : ${cplYear || '미기입'}\n총비행시간 : ${hours || '미기입'}\n${note ? `문의메시지 : ${note}\n` : ''}상담 요청드립니다.\n개인정보수집및활용에 동의합니다`
+      : `Anonymous or Nickname : ${name}\nMobile Number: ${phone}\nEmail Address: ${email || 'N/A'}\nCPL Issue Year : ${cplYear || 'N/A'}\nTotal Flight Hours : ${hours || 'N/A'}\n${note ? `Message : ${note}\n` : ''}I would like to request a consultation.\nI consent to the collection and use of personal information.`;
 
   const smsHref = `sms:${selectedAdvisor.phoneRaw}?body=${encodeURIComponent(formattedMessage)}`;
 

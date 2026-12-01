@@ -33,9 +33,9 @@ export const COUNSELORS: Counselor[] = [
     phoneDisplay: '010-2703-7112',
     phoneRaw: '01027037112',
     smsBodyKo:
-      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.\n개인정보수집및활용에 동의합니다',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n상담 요청드립니다.\n개인정보수집및활용에 동의합니다',
     smsBodyEn:
-      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.\nI consent to the collection and use of personal information.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nI would like to request a consultation.\nI consent to the collection and use of personal information.',
   },
   {
     id: 'harrison',
@@ -46,9 +46,9 @@ export const COUNSELORS: Counselor[] = [
     phoneDisplay: '010-3962-7856',
     phoneRaw: '01039627856',
     smsBodyKo:
-      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.\n개인정보수집및활용에 동의합니다',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n상담요청드립니다.\n개인정보수집및활용에 동의합니다',
     smsBodyEn:
-      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.\nI consent to the collection and use of personal information.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nI would like to request a consultation.\nI consent to the collection and use of personal information.',
   },
 ];
 
@@ -119,9 +119,9 @@ export const FLEET_DATA: FleetItem[] = [
     roleKo: '중장거리 전용 화물 운송 (Widebody Cargo)',
     roleEn: 'Medium & Long-Haul Widebody Cargo',
     detailKo:
-      '한국·일본·중국·인도·호주·중동 등 중장거리 네트워크 확장을 위한 광동체 화물기 도입을 추진 중으로, 향후 상위 기종 전환(Widebody Upgrade) 비전을 제공합니다.',
+      '한국·일본·중국·인도·호주·중동 등 중장거리 네트워크 확장을 위한 중형기 화물기 도입을 추진 중으로, 향후 상위 기종 전환(Widebody Upgrade) 비전을 제공합니다.',
     detailEn:
-      'Planned widebody freighter platform enabling routes to Korea, Japan, India, Australia, and the Middle East—offering clear long-term upgrade pathways.',
+      'Planned medium-sized freighter platform enabling routes to Korea, Japan, China, India, Australia, and the Middle East—offering clear long-term widebody upgrade pathways.',
   },
 ];
 
