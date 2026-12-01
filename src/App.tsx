@@ -183,9 +183,20 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 md:pt-8 md:pb-16">
             {/* Large Prominent Language Switcher Bar (Korean / ENGLISH) */}
             <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-200">
-              <div className="flex items-center gap-2 text-sm text-slate-700">
-                <Plane className="w-4 h-4 text-sky-700 shrink-0" />
-                <span className="font-semibold">{t.hero.kicker}</span>
+              <div className="flex flex-col gap-1.5">
+                <a
+                  href="https://www.avi8airways.com/#home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4 w-fit"
+                >
+                  <span>{t.footer.refSite}</span>
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+                </a>
+                <div className="flex items-center gap-2 text-sm text-slate-700">
+                  <Plane className="w-4 h-4 text-sky-700 shrink-0" />
+                  <span className="font-semibold">{t.hero.kicker}</span>
+                </div>
               </div>
 
               <div
@@ -493,6 +504,29 @@ export default function App() {
 
         {/* SECTION 03: ROUTE NETWORK & EXPANSION MARKETS */}
         <RouteNetworkSection lang={lang} />
+
+        {/* MID-PAGE OFFICIAL WEBSITE REFERENCE LINK */}
+        <div className="bg-slate-100 border-t border-slate-200 py-5">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-800">
+              <Link2 className="w-4 h-4 text-sky-700 shrink-0" />
+              <span>
+                {lang === 'ko'
+                  ? 'AVi8 Airways 공식 항공사 웹사이트 안내'
+                  : 'AVi8 Airways Official Airline Website'}
+              </span>
+            </div>
+            <a
+              href="https://www.avi8airways.com/#home"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 min-h-[40px] rounded-lg bg-white border border-slate-300 hover:border-sky-600 text-sm font-semibold text-sky-700 hover:text-sky-900 transition-colors w-fit whitespace-nowrap shrink-0"
+            >
+              <span>avi8airways.com</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </div>
 
         {/* SECTION 04: FFS SIMULATOR TRAINING CENTER */}
         <section id="simulator" className="py-16 md:py-24 bg-[#0B1528] text-slate-100">
