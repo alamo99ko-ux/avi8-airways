@@ -628,9 +628,12 @@ export default function App() {
                           <h3 className="text-xl font-bold text-slate-900">
                             {lang === 'ko' ? c.nameKo : c.nameEn}
                           </h3>
-                          <span className="font-mono text-lg font-bold text-sky-700 tabular-nums">
+                          <a
+                            href={smsUrl}
+                            className="font-mono text-lg font-bold text-sky-700 hover:text-sky-900 underline decoration-sky-300 underline-offset-4 tabular-nums"
+                          >
                             {c.phoneDisplay}
-                          </span>
+                          </a>
                         </div>
                       </div>
 

@@ -30,12 +30,12 @@ export const COUNSELORS: Counselor[] = [
     nameEn: 'Cindy',
     roleKo: '부기장 입사·훈련 상담 담당',
     roleEn: 'First Officer Recruitment & Training Advisor',
-    phoneDisplay: '010-2441-7870',
-    phoneRaw: '01024417870',
+    phoneDisplay: '010-2703-7112',
+    phoneRaw: '01027037112',
     smsBodyKo:
-      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.\n개인정보수집및활용에 동의합니다',
     smsBodyEn:
-      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.\nI consent to the collection and use of personal information.',
   },
   {
     id: 'harrison',
@@ -46,9 +46,9 @@ export const COUNSELORS: Counselor[] = [
     phoneDisplay: '010-3962-7856',
     phoneRaw: '01039627856',
     smsBodyKo:
-      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.',
+      '익명 또는 닉네임 :\n휴대번호:\n이메일주소:\nCPL 취득년도 :\n총비행시간 :\n메시지 남겨주시면 상담일자를 안내드리겠습니다.\n개인정보수집및활용에 동의합니다',
     smsBodyEn:
-      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.',
+      'Anonymous or Nickname :\nMobile Number:\nEmail Address:\nCPL Issue Year :\nTotal Flight Hours :\nPlease leave a message and we will guide you on your consultation date.\nI consent to the collection and use of personal information.',
   },
 ];
 
